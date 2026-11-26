@@ -9,7 +9,7 @@ app.use(helmet());
 
 const PORT = process.env.PORT || 3000;
 
-dbConnect(process.env.URI)
+dbConnect()
     .then(() => {
         console.log("Data base connection established.");
     })

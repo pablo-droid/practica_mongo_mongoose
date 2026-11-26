@@ -1,8 +1,8 @@
 import mongoose from "mongoose";
 
-export const dbConnect = async (uri) => {
+export const dbConnect = async () => {
     try {
-        await mongoose.connect(uri);
+        await mongoose.connect(process.env.URI);
     } catch (error) {
         throw `Data base connection failed: ${error}`;
     }
