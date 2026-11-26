@@ -1,5 +1,5 @@
 import {Router} from "express"
-import { getServices, getServiceById, postService, putService, deleteService } from "../controllers/controllers.js";
+import { getServices, getServiceById, postService, putService, deleteService } from "../controllers/controllers-service.js";
 
 const router = Router();
 

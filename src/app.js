@@ -1,7 +1,8 @@
 import express from "express"
 import "dotenv/config";
 import helmet from "helmet";
-import router from "./routes/routes.js"
+import routerService from "./routes/routes-service.js"
+import routerProduct from "./routes/routes-product.js"
 import { dbConnect } from "./config/dbmongoose.js";
 
 const app = express();
@@ -19,7 +20,8 @@ dbConnect()
 
 app.use(express.urlencoded())
 app.use(express.json());
-app.use("/", router);
+app.use("/", routerService);
+app.use("/", routerProduct);
 
 app.listen(PORT, () => {
     console.log(`server running on port: ${PORT}`);
